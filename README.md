@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Lakshmi Sahiti Varada 👋
 
-<!--
-**lakshmisahitivarada/lakshmisahitivarada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** | SQL · Python · Power BI | Salesforce Marketing Cloud  
+📍 Nuremberg, Germany | M.Sc. Applied Data Science @ SRH University  
+🔍 Open to **Werkstudent** and **Junior Data Analyst** roles in Germany
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+`SQL` `Python` `pandas` `Power BI` `MySQL` `Salesforce Marketing Cloud` `Jupyter` `SQLAlchemy`
+
+### Currently learning
+`Scikit-learn` · `Statistical Modelling` · `Machine Learning`
+
+---
+
+📫 [LinkedIn](https://linkedin.com/in/lakshmi-sahiti-varada) · [lakshmisahiti.varada@gmail.com](mailto:lakshmisahiti.varada@gmail.com)
